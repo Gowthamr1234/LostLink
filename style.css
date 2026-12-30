@@ -494,3 +494,88 @@ a:focus-visible {
     flex-direction: column;
   }
 }
+
+/* Incident guidance form */
+
+[hidden] {
+  display: none !important;
+}
+
+.incident-form {
+  margin-top: 25px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e1e8f1;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(31, 60, 100, 0.06);
+}
+
+.form-heading {
+  margin-bottom: 25px;
+}
+
+.form-heading h3 {
+  margin: 8px 0;
+  font-size: 25px;
+  color: #17243b;
+}
+
+.form-heading p:last-child {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #17243b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 13px;
+  background: #f8faff;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+  color: #17243b;
+  font: inherit;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: 2px solid #1768e8;
+  outline-offset: 2px;
+  border-color: #1768e8;
+}
+
+.incident-form h4 {
+  margin: 25px 0 15px;
+  color: #1768e8;
+  font-size: 17px;
+}
+
+.incident-form button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .incident-form {
+    padding: 18px;
+  }
+
+  .form-heading h3 {
+    font-size: 22px;
+  }
+}
