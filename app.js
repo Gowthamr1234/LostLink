@@ -152,8 +152,30 @@ choiceCards.forEach(card => {
     }
 
     selectionResult.hidden = false;
-  });
+  
+const incidentForm =
+  document.getElementById("incidentForm");
+
+const placeFields =
+  document.getElementById("placeFields");
+
+const travelFields =
+  document.getElementById("travelFields");
+
+incidentForm.hidden = false;
+
+placeFields.hidden = choice !== "place";
+travelFields.hidden = choice !== "travel";
+
+incidentForm.scrollIntoView({
+  behavior: "smooth",
+  block: "start"
 });
+
+
+});
+});
+
 
 choiceCards.forEach(card => {
   card.setAttribute("aria-pressed", "false");
