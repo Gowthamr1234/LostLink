@@ -95,7 +95,102 @@
         </div>
         <span class="result-badge" data-i18n="firstMilestone">First step selected</span>
       </div>
-    </section>
+   
+<div class="incident-form" id="incidentForm" hidden>
+  <div class="form-heading">
+    <p class="eyebrow">INCIDENT DETAILS</p>
+    <h3>Tell us what happened</h3>
+    <p>Provide approximate information. Do not enter sensitive personal details.</p>
+  </div>
+
+  <form id="incidentDetailsForm">
+
+    <div class="form-group">
+      <label for="incidentDate">Date of incident</label>
+      <input type="date" id="incidentDate" required>
+    </div>
+
+    <div class="form-group">
+      <label for="incidentType">What happened?</label>
+      <select id="incidentType" required>
+        <option value="">Select an option</option>
+        <option value="Lost">Phone lost</option>
+        <option value="Suspected theft">Suspected theft</option>
+        <option value="Not sure">Not sure</option>
+      </select>
+    </div>
+
+    <div id="placeFields" hidden>
+      <h4>Location information</h4>
+
+      <div class="form-group">
+        <label for="placeName">Where did it happen?</label>
+        <input
+          type="text"
+          id="placeName"
+          placeholder="Example: College or bus stand"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="placeDistrict">District</label>
+        <input
+          type="text"
+          id="placeDistrict"
+          placeholder="Example: Coimbatore"
+        >
+      </div>
+    </div>
+
+    <div id="travelFields" hidden>
+      <h4>Journey information</h4>
+
+      <div class="form-group">
+        <label for="travelMode">Mode of travel</label>
+        <select id="travelMode">
+          <option value="">Select transport</option>
+          <option value="Bus">Bus</option>
+          <option value="Train">Train</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="origin">Journey starting point</label>
+        <input
+          type="text"
+          id="origin"
+          placeholder="Starting place"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="destination">Journey destination</label>
+        <input
+          type="text"
+          id="destination"
+          placeholder="Destination"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="lastKnownLocation">Approximate place where phone went missing</label>
+        <input
+          type="text"
+          id="lastKnownLocation"
+          placeholder="If known"
+        >
+      </div>
+    </div>
+
+    <button type="submit" class="button button-primary">
+      Prepare incident summary
+    </button>
+
+  </form>
+</div>
+
+ </section>
 
     <section class="section security-section" id="security">
       <div class="section-heading">
