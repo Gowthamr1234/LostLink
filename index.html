@@ -1,0 +1,143 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LostLink helps people understand the next steps after losing a mobile phone.">
+  <title>LostLink | Lost-phone assistance</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LostLink home">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span>LostLink</span>
+    </a>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a href="#how-it-works" data-i18n="howItWorks">How it works</a>
+      <button class="language-button" id="languageToggle" type="button" aria-label="Switch language">தமிழ்</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">LOST-PHONE ASSISTANCE • TAMIL NADU</p>
+        <h1 data-i18n="heroTitle">Lost your phone?<br><span>Know what to do next.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">
+          Get clear guidance for police reporting, likely jurisdiction and protecting your digital accounts — all in one place.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#start" data-i18n="startButton">Start incident guidance</a>
+          <a class="button button-secondary" href="#security" data-i18n="securityButton">Secure my accounts</a>
+        </div>
+        <p class="trust-note"><span class="status-dot"></span><span data-i18n="privacyNote">Privacy-first design. Your incident details are not submitted by LostLink.</span></p>
+      </div>
+
+      <div class="hero-panel" aria-label="LostLink assistance overview">
+        <div class="panel-topline"><span class="panel-icon">✦</span><span data-i18n="assistantLabel">YOUR NEXT-STEP ASSISTANT</span></div>
+        <div class="panel-step">
+          <span class="step-number">01</span>
+          <div><strong data-i18n="panelStep1">Understand the incident</strong><small data-i18n="panelStep1Sub">Everyday location or travel</small></div>
+          <span class="step-check">✓</span>
+        </div>
+        <div class="panel-step">
+          <span class="step-number">02</span>
+          <div><strong data-i18n="panelStep2">Check location guidance</strong><small data-i18n="panelStep2Sub">Likely jurisdiction, where data exists</small></div>
+          <span class="step-check">⌖</span>
+        </div>
+        <div class="panel-step">
+          <span class="step-number">03</span>
+          <div><strong data-i18n="panelStep3">Protect your accounts</strong><small data-i18n="panelStep3Sub">SIM, banking and device security</small></div>
+          <span class="step-check">◇</span>
+        </div>
+        <div class="panel-step">
+          <span class="step-number">04</span>
+          <div><strong data-i18n="panelStep4">Prepare your report</strong><small data-i18n="panelStep4Sub">Review before using official services</small></div>
+          <span class="step-check">▤</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="notice" role="note">
+      <span class="notice-symbol">i</span>
+      <p data-i18n="noticeText"><strong>Important:</strong> LostLink is an independent assistance tool, not a police or government portal. It does not register complaints, block SIM cards or track phones.</p>
+    </section>
+
+    <section class="section" id="start">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="startEyebrow">LET'S GET STARTED</p>
+        <h2 data-i18n="startTitle">Where did you lose your phone?</h2>
+        <p data-i18n="startDescription">Choose the situation that best describes what happened. You can change your choice later.</p>
+      </div>
+
+      <div class="choice-grid">
+        <button class="choice-card" type="button" data-choice="place">
+          <span class="choice-icon" aria-hidden="true">⌖</span>
+          <span class="choice-title" data-i18n="placeTitle">At a location</span>
+          <span class="choice-description" data-i18n="placeDescription">At college, home, work, a shop or another public place.</span>
+          <span class="choice-link" data-i18n="chooseThis">Choose this →</span>
+        </button>
+        <button class="choice-card" type="button" data-choice="travel">
+          <span class="choice-icon" aria-hidden="true">↗</span>
+          <span class="choice-title" data-i18n="travelTitle">During travel</span>
+          <span class="choice-description" data-i18n="travelDescription">On a bus, train or another journey between places.</span>
+          <span class="choice-link" data-i18n="chooseThis">Choose this →</span>
+        </button>
+      </div>
+
+      <div class="selection-result" id="selectionResult" aria-live="polite" hidden>
+        <div>
+          <strong id="selectionTitle"></strong>
+          <p id="selectionText"></p>
+        </div>
+        <span class="result-badge" data-i18n="firstMilestone">First step selected</span>
+      </div>
+    </section>
+
+    <section class="section security-section" id="security">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="urgentEyebrow">NEED URGENT HELP?</p>
+        <h2 data-i18n="securityTitle">Protect your digital access</h2>
+        <p data-i18n="securityDescription">You do not need to finish the location steps before reviewing these actions.</p>
+      </div>
+      <div class="security-grid">
+        <article class="security-card">
+          <span>01</span>
+          <h3 data-i18n="bankTitle">Financial accounts</h3>
+          <p data-i18n="bankText">Contact your bank or payment provider through its official channel if you suspect your accounts may be at risk.</p>
+        </article>
+        <article class="security-card">
+          <span>02</span>
+          <h3 data-i18n="simTitle">SIM card</h3>
+          <p data-i18n="simText">Contact your mobile operator using its official helpline or service channel to secure the SIM.</p>
+        </article>
+        <article class="security-card">
+          <span>03</span>
+          <h3 data-i18n="accountTitle">Email and cloud accounts</h3>
+          <p data-i18n="accountText">Use the official Google or Apple account security pages to review sessions and protect access.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="simpleEyebrow">SIMPLE BY DESIGN</p>
+        <h2 data-i18n="howTitle">Guidance, not guesswork.</h2>
+      </div>
+      <div class="three-points">
+        <div><b>01</b><strong data-i18n="point1Title">Understand</strong><p data-i18n="point1Text">Describe where and how the phone went missing.</p></div>
+        <div><b>02</b><strong data-i18n="point2Title">Prepare</strong><p data-i18n="point2Text">Get location guidance and a clear action checklist.</p></div>
+        <div><b>03</b><strong data-i18n="point3Title">Proceed</strong><p data-i18n="point3Text">Continue through the appropriate official services.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">L</span><span>LostLink</span></a>
+    <p data-i18n="footerText">An independent project concept. Always verify procedures with official authorities and service providers.</p>
+  </footer>
+</body>
+</html>
